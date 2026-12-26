@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0E14,100:1B2A4A&height=210&section=header&text=NightFury&fontColor=ffffff&fontSize=66&fontAlignY=34&desc=Full-Stack%20%C2%B7%20SysAdmin%20%C2%B7%20OS%20Builder&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="NightFury" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0E14,100:1B2A4A&height=210&section=header&text=NightFury&fontColor=ffffff&fontSize=66&fontAlignY=34&desc=Full-Stack%20%C2%B7%20SysAdmin&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="NightFury" />
 
 <a href="https://forgenet.fr">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=800&lines=Founder+%40+Forge+Network+%E2%80%94+forgenet.fr;Multi-tenant+SaaS+%C2%B7+one+database+schema+per+customer;~20+apps+in+production+%C2%B7+445+models+%C2%B7+fr%2Fen%2Fes%2Fde;TypeScript+%C2%B7+Flutter+%C2%B7+Godot+%C2%B7+PostgreSQL+%C2%B7+Docker+%C2%B7+Debian" alt="What I do" />
@@ -27,7 +27,7 @@ I work on the whole stack: the database, the API, the interface, and the Debian 
 
 ```javascript
 const nightFury = {
-  role:    ["Full-Stack", "SysAdmin", "Data Eng", "OS Builder"],
+  role:    ["Full-Stack", "SysAdmin", "Data Eng"],
   founder: "Forge Network · forgenet.fr",
   stack:   ["TypeScript", "Next.js", "React", "Node", "Dart", "Godot", "PostgreSQL", "Docker", "Linux"],
   now:     ["Capibara (SaaS suite)", "Knockisle (platform fighter)"],
