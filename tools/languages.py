@@ -23,7 +23,7 @@ import json
 import os
 import sys
 
-# Même règle que tools/estimate.py.
+# Dossiers installés ou produits par une compilation.
 ALWAYS_EXCLUDED = {
     "node_modules", ".next", ".git", ".turbo", ".venv", "__pycache__",
     ".gradle", ".cache", ".godot",

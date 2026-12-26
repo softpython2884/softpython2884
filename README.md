@@ -78,8 +78,8 @@ than one server, the docs explain how to add Redis and BullMQ.
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~134k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Est._effort-~10_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_110k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Effort-from_11_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 [![Repo](https://img.shields.io/badge/▶_Read_the_source-181717?style=for-the-badge&labelColor=0B0E14&logo=github)](https://github.com/softpython2884/OpenCoperLock)
 [![Live](https://img.shields.io/badge/copper.forgenet.fr-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://copper.forgenet.fr)
@@ -138,8 +138,8 @@ CRM · French invoicing (Factur-X) · Accounting with FEC export · Shop · Inve
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~7.03M%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Est._effort-~541_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_4.0M%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Effort-from_400_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 [![Visit Capibara](https://img.shields.io/badge/▶_capibara.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://capibara.fr)
 [![Forge Network](https://img.shields.io/badge/forgenet.fr-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr)
@@ -181,8 +181,8 @@ signed, so an app can check its licence offline.
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~597k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Est._effort-~46_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_240k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Effort-from_24_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 [![Live](https://img.shields.io/badge/▶_forgenet.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr)
 [![Console](https://img.shields.io/badge/console.forgenet.fr-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://console.forgenet.fr)
@@ -221,8 +221,8 @@ checks Discord's limits (five buttons per row, five rows per message) before you
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~787k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Est._effort-~61_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_540k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Effort-from_54_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 [![Live](https://img.shields.io/badge/▶_marcusbot.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://marcusbot.fr)
 
@@ -265,8 +265,8 @@ network blocks it.
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~469k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Est._effort-~36_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_310k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Effort-from_31_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 [![Download](https://img.shields.io/badge/▶_Download-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr/telechargements/elipse)
 
@@ -308,8 +308,8 @@ them starts a second copy and connects the two.
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~982k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Est._effort-~76_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_570k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Effort-from_57_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 [![Play](https://img.shields.io/badge/▶_fallended.forgenet.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://fallended.forgenet.fr)
 [![Download](https://img.shields.io/badge/Download_%C2%B7_Windows-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://fallended.forgenet.fr/#dl)
@@ -352,8 +352,8 @@ and a test fails if a decimal ends up in that code.
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~121k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Est._effort-~9_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_110k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Effort-from_11_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 <sub><i>The networking add-ons (netfox and noray) aren't mine and aren't counted.</i></sub>
 
@@ -396,8 +396,8 @@ resource pack for the textures of the unique weapons.
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~927k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Est._effort-~71_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_770k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Effort-from_77_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 [![Code](https://img.shields.io/badge/▶_Source_code-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://github.com/softpython2884/Guildy)
 [![Download](https://img.shields.io/badge/Download_%C2%B7_latest_release-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://github.com/softpython2884/Guildy/releases/latest)
@@ -409,22 +409,22 @@ resource pack for the textures of the unique weapons.
 
 ### <img src="https://api.iconify.design/lucide/calculator.svg?color=%237C3AED&height=24" height="24" alt="" />&nbsp; About the estimates
 
-| Project | Lines counted | Effort | Rebuild cost | Written / kept |
-|:---|---:|---:|---:|---:|
-| **Capibara** | 1 552 946 | 541 person-months | ~7.03 M€ | 1.17× |
-| **Fallended** | 357 433 | 76 person-months | ~982 k€ | n/a |
-| **Guildy** | 214 208 | 71 person-months | ~927 k€ | 1.10× |
-| **Marcus** | 125 788 | 61 person-months | ~787 k€ | 2.02× |
-| **Forge Network** | 70 128 | 46 person-months | ~597 k€ | 2.59× |
-| **Elipse RSAI** | 118 299 | 36 person-months | ~469 k€ | 1.09× |
-| **OpenCoperLock** | 29 105 | 10 person-months | ~134 k€ | 1.12× |
-| **Knockisle** | 29 508 | 9 person-months | ~121 k€ | 1.10× |
+| Project | Lines counted | Person-months | Cost |
+|:---|---:|---:|---:|
+| **Capibara** | 560 000 | 400 to 870 | 4.0 to 8.6 M€ |
+| **Guildy** | 110 000 | 77 to 170 | 770 k€ to 1.6 M€ |
+| **Fallended** | 80 000 | 57 to 120 | 570 k€ to 1.2 M€ |
+| **Marcus** | 76 000 | 54 to 120 | 540 k€ to 1.2 M€ |
+| **Elipse RSAI** | 44 000 | 31 to 67 | 310 to 670 k€ |
+| **Forge Network** | 34 000 | 24 to 52 | 240 to 510 k€ |
+| **OpenCoperLock** | 16 000 | 11 to 24 | 110 to 240 k€ |
+| **Knockisle** | 16 000 | 11 to 24 | 110 to 240 k€ |
 
-<sub>Nobody paid these amounts. They are an estimate of what it would cost to rebuild each project from scratch with a senior team, at about 650 € a day. I calculate them with <a href="tools/estimate.py"><code>tools/estimate.py</code></a>.</sub>
+<sub>Nobody paid these amounts. They are what it would cost to have a team of developers rebuild each project without AI. I calculate them with <a href="tools/estimate.py"><code>tools/estimate.py</code></a>.</sub>
 
-<sub>The script sorts the files by type (payments, security, interface, tests, docs...) and each type has its own speed in lines per hour, because billing code takes longer to write than a form. Blank lines don't count. Code that was written and then deleted counts for half, and 20 % is added for architecture, deployment and operations.</sub>
+<sub>To know how fast a team really works, I measured eight open source projects on their git history up to November 2022: Cal.com, n8n, Outline, Directus, Medusa, Hoppscotch, AppFlowy and erxes. The low figure uses the speed of the fastest team, the high one uses the median. Tests, comments, blank lines and generated files aren't counted. It's less reliable for the games, because the eight projects are web and desktop apps.</sub>
 
-<sub>A person-month is one person working full time for a month, so 541 person-months is about 45 people for a year. "Written / kept" compares all the lines ever written with the ones still there. Fallended has no ratio because its git history starts with a backup of the whole project.</sub>
+<sub>A person-month is one developer working full time for a month, counted at about 10 000 €.</sub>
 
 </div>
 
