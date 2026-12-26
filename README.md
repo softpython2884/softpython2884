@@ -209,7 +209,7 @@ valid one. Elipse RSAI runs on it.
 
 ### <img src="https://api.iconify.design/lucide/bot.svg?color=%237C3AED&height=24" height="24" alt="" /> Marcus &nbsp;·&nbsp; <sub>marcusbot.fr</sub>
 
-<sub><img src="https://api.iconify.design/lucide/circle-pause.svg?color=%2394A3B8&height=12" height="12" alt="" /> Maintenance on hold while I finish Capibara; it picks up again right after.</sub>
+<sub><img src="assets/icons/refresh-cw.svg" height="12" alt="" /> Version 2, a full rewrite, is written but not live yet; the figures here are for the version running today.</sub>
 
 *A Discord bot that server owners extend themselves — by drawing what they want, not by writing code.*
 
