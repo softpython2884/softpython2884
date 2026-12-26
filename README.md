@@ -198,6 +198,8 @@ signed, so an app can check its licence offline.
 
 <sub><img src="assets/icons/refresh-cw.svg" height="12" alt="" /> Version 2 is a full rewrite. It's written but not online yet, so the numbers here are for the current version.</sub>
 
+<sub><img src="assets/icons/lock.svg" height="12" alt="" /> The repository used to be public. I made it private after another group forked the bot, renamed it and sold it. The community still has access, but it's more limited now.</sub>
+
 *A Discord bot you can extend yourself, without writing code.*
 
 ![Discord.js](https://img.shields.io/badge/Discord.js_14-000?style=flat-square&labelColor=0B0E14&logo=discord&logoColor=5865F2)
