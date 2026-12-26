@@ -368,7 +368,7 @@ The choice everything else follows from: **a match contains no decimals**. Onlin
 ahead on a guess of what the others are pressing, then rewinds and replays when the guess was wrong.
 That only works if every machine reaches exactly the same result, so the whole match is one array of
 integers, Godot's own physics is left out of the fight, and a test fails if a floating-point number
-turns up in that folder. What it buys is a thin connection: mostly the buttons pressed, plus a full
+turns up in the match code. What it buys is a thin connection: mostly the buttons pressed, plus a full
 copy of the match ten times a second to catch any drift.
 
 <sub>Tournaments from 4 to 16 players, where each online duel is refereed by one of its two players rather than by the host · ten seconds to come back after a dropped connection · eight-lesson tutorial and a training mode that shows what each hit reaches · 60 fps on a laptop without a dedicated graphics card · French and English, remappable keys, large text, colour-blind colours · if the host leaves, the match ends · pictures, voices and music are AI-generated</sub>
