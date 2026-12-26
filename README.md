@@ -504,6 +504,8 @@ that are already running.
 [![Mp3Utils](https://img.shields.io/badge/Mp3Utils-DJ_playlists_to_tagged_MP3-22D3EE?style=flat-square&labelColor=0B0E14)](https://github.com/softpython2884/Mp3Utils)
 [![CreepOS](https://img.shields.io/badge/CreepOS-horror_fake--OS_game-7C3AED?style=flat-square&labelColor=0B0E14)](https://github.com/softpython2884/CreepOS)
 
+<sub>Some of my older repositories were mostly vibecoded: <a href="https://github.com/softpython2884/Macro">Macro</a>, <a href="https://github.com/softpython2884/StudyVerse">StudyVerse</a>, <a href="https://github.com/softpython2884/SimuBourse">SimuBourse</a>, <a href="https://github.com/softpython2884/IntelliPlan">IntelliPlan</a> and <a href="https://github.com/softpython2884/OpenMark-Blog">OpenMark-Blog</a>. They're ideas I tried for fun over a weekend or a holiday. They aren't stable or secure, some features don't work, and they aren't very practical to use.</sub>
+
 </div>
 
 ---
