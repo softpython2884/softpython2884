@@ -420,7 +420,7 @@ resource pack for the textures of the unique weapons.
 | **OpenCoperLock** | 16 000 | 11 to 24 | 110 to 240 k€ |
 | **Knockisle** | 16 000 | 11 to 24 | 110 to 240 k€ |
 
-<sub>Nobody paid these amounts. They are what it would cost to have a team of developers rebuild each project without AI. I calculate them with <a href="tools/estimate.py"><code>tools/estimate.py</code></a>.</sub>
+<sub>Nobody paid these amounts. They are what it would cost to have a team of developers rebuild each project without AI. I also get help from AI, more or less depending on the project, so these aren't my real costs. The script is <a href="tools/estimate.py"><code>tools/estimate.py</code></a>.</sub>
 
 <sub>To know how fast a team really works, I measured eight open source projects on their git history up to November 2022: Cal.com, n8n, Outline, Directus, Medusa, Hoppscotch, AppFlowy and erxes. The low figure uses the speed of the fastest team, the high one uses the median. Tests, comments, blank lines and generated files aren't counted. It's less reliable for the games, because the eight projects are web and desktop apps.</sub>
 
