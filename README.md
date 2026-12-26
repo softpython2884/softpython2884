@@ -19,13 +19,11 @@
 
 ### <img src="https://api.iconify.design/lucide/user-round.svg?color=%237C3AED&height=22" height="22" alt="" />&nbsp; About
 
-I'm **NightFury**, a French developer, and I run **Forge Network** (`forgenet.fr`) — a non-profit
+I'm **NightFury**, a French developer. I run **Forge Network** (`forgenet.fr`), a non-profit
 association that publishes the projects on this page.
 
-I tend to take a product across its whole stack rather than one layer of it: the database and its
-isolation model, the API, the interface, then the Debian machine it runs on — nginx, Docker, PM2,
-certificates, backups. Most of what follows exists because something had to be decided at that
-level.
+I work on the whole stack: the database, the API, the interface, and the Debian server it all runs on
+(nginx, Docker, PM2, certificates, backups).
 
 ```javascript
 const nightFury = {
@@ -39,11 +37,10 @@ const nightFury = {
 
 ---
 
-## <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; OpenCoperLock &nbsp;·&nbsp; <sub>the open-source one</sub>
+## <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; OpenCoperLock &nbsp;·&nbsp; <sub>open source</sub>
 
-> My main open-source project. Most of the work below is private, so this is where the claims on
-> this page can be checked against the source — along with Guildy, further down, whose code is
-> public too.
+> My main open-source project. Most of the projects below are private, but you can read the code of
+> this one and of Guildy.
 
 <div align="center">
 
@@ -52,7 +49,7 @@ const nightFury = {
 
 ### <img src="https://api.iconify.design/lucide/hard-drive.svg?color=%237C3AED&height=24" height="24" alt="" /> A private cloud for one dedicated machine
 
-*A self-hostable Drive — files, folders, quotas, sharing — with three things most "drop a file" tools don't have.*
+*A self-hosted drive for your files and folders, with quotas and sharing.*
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square&labelColor=0B0E14&logo=typescript&logoColor=3178C6)
 ![Next.js](https://img.shields.io/badge/Next.js_15-000?style=flat-square&labelColor=0B0E14&logo=nextdotjs)
@@ -61,18 +58,17 @@ const nightFury = {
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=flat-square&labelColor=0B0E14&logo=postgresql&logoColor=4169E1)
 ![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&labelColor=0B0E14&logo=docker&logoColor=2496ED)
 
-**Quick-Upload** opens a temporary drop zone on any device from a code — no login — with optional
-password, expiry and usage limit. **Remote-Upload** makes the server fetch a link itself, so a phone
-on a metered connection never relays the bytes. **Hybrid encryption** is a choice made per folder:
-encrypted at rest so the antivirus can still scan the file, or a zero-knowledge vault encrypted in
-the browser that the server cannot read at all.
+**Quick-Upload** gives you a code that opens a temporary drop zone on any device, without logging in.
+You can add a password, an expiry date and a usage limit. With **Remote-Upload**, you give a link and
+the server downloads the file itself, so your phone doesn't use its data. **Hybrid encryption** is
+chosen per folder: either the server encrypts the files and the antivirus can still scan them, or your
+browser does it and the server can't read them.
 
-Shared Spaces are encrypted server-side only, because a zero-knowledge vault cannot be shared —
-that trade-off is written in the docs rather than left for you to discover. Same for the rest:
-background work runs inside the API process to keep a deployment to a single moving part, with
-Redis/BullMQ documented as the upgrade for horizontal scale instead of required up front.
+Shared Spaces are only encrypted on the server, because a folder encrypted in the browser can't be
+shared. Background jobs run inside the API, so there is no extra worker to deploy. If you need more
+than one server, the docs explain how to add Redis and BullMQ.
 
-<sub>Antivirus scanning on upload · WebDAV mounting · personal-token REST API · desktop right-click integration · one-click self-update from GitHub · architecture, security policy and a candid threat model in `docs/`</sub>
+<sub>Antivirus scanning on upload · WebDAV mounting · personal-token REST API · desktop right-click integration · one-click self-update from GitHub · architecture, security policy and threat model in `docs/`</sub>
 
 ![arch](https://img.shields.io/badge/Architecture-pnpm_monorepo-7C3AED?style=flat-square&labelColor=0B0E14)
 ![files](https://img.shields.io/badge/TS_files-~153-22D3EE?style=flat-square&labelColor=0B0E14)
@@ -97,10 +93,9 @@ Redis/BullMQ documented as the upgrade for horizontal scale instead of required 
 
 ## <img src="https://api.iconify.design/lucide/rocket.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; Flagship Work
 
-> Four systems in production, two games and a Minecraft mod. The mod's code is public; the other six
-> are private — client work, products that are sold, and games whose source isn't ready to
-> publish — so their links go to the live product or the download, and the numbers come from the
-> repositories.
+> Four systems in production, two games and a Minecraft mod. The mod's code is public. The rest is
+> private (client work, products that are sold, games whose code isn't ready to be published), so the
+> links go to the live product or to the download.
 
 <div align="center">
 
@@ -110,7 +105,7 @@ Redis/BullMQ documented as the upgrade for horizontal scale instead of required 
 
 ### <img src="https://api.iconify.design/lucide/bird.svg?color=%237C3AED&height=24" height="24" alt="" /> Capibara &nbsp;·&nbsp; <sub>private · in production</sub>
 
-*The software a small company runs its day on: quotes, invoices, accounting, customers, stock, staff, shop — and the website that fronts it.*
+*Management software for small companies: quotes, invoices, accounting, customers, stock, staff, an online shop and the company website.*
 
 ![Next.js](https://img.shields.io/badge/Next.js_15-000?style=flat-square&labelColor=0B0E14&logo=nextdotjs)
 ![React](https://img.shields.io/badge/React_19-000?style=flat-square&labelColor=0B0E14&logo=react&logoColor=61DAFB)
@@ -120,20 +115,18 @@ Redis/BullMQ documented as the upgrade for horizontal scale instead of required 
 ![Stripe](https://img.shields.io/badge/Stripe-000?style=flat-square&labelColor=0B0E14&logo=stripe&logoColor=635BFF)
 ![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&labelColor=0B0E14&logo=docker&logoColor=2496ED)
 
-Around twenty applications sharing one set of customers, one accounting ledger and one search index,
-so an invoice, the stock movement behind it and the ticket about it are the same object seen from
-three places. Each company also gets a public website it edits itself, built from blocks, served
-from its own domain.
+About twenty apps that share the same customers, the same accounts and the same search. When someone
+orders on the website, the stock is updated, the invoice is created and the accounting follows. Each
+company builds its own website from blocks and can put it on its own domain.
 
-The isolation is structural rather than a filter: **every customer gets its own copy of the database
-schema**, so one company's data can't turn up in another's query even if a `WHERE` clause is
-forgotten. What it costs is honest to state — a schema change has to be replayed on every customer,
-which is where the 332 tenant migrations come from, and why a deployment stops instead of running
-new code against a database that hasn't caught up.
+**Each company has its own database schema**, so its data can't show up in another company's account,
+even if a query forgets a filter. The downside is that every schema change has to run on every
+company. There are 332 of these migrations so far, and a deployment stops if a database isn't up to
+date.
 
 CRM · French invoicing (Factur-X) · Accounting with FEC export · Shop · Inventory · Manufacturing · Purchasing · Planning & bookings · E-signature · Support · Projects · HR · Training · Blog · Newsletter · Chat · Wiki & storage
 
-<sub>Permissions are re-read from the database on every call rather than trusted from the session · Meilisearch, MinIO, a mail server with webmail, self-hosted video and a Stripe Connect marketplace each run as their own container · Not multi-region and not one database per client: a single Postgres holds them all, and scaling past one machine is a known open problem rather than a solved one.</sub>
+<sub>Permissions checked in the database on every call · Meilisearch, MinIO, a mail server with webmail and self-hosted video, each in its own container · Stripe Connect marketplace · everything runs on a single machine for now</sub>
 
 ![files](https://img.shields.io/badge/TS_files-~7%2C170-7C3AED?style=flat-square&labelColor=0B0E14)
 ![loc](https://img.shields.io/badge/LOC-~1.42M-22D3EE?style=flat-square&labelColor=0B0E14)
@@ -148,8 +141,6 @@ CRM · French invoicing (Factur-X) · Accounting with FEC export · Shop · Inve
 ![cost](https://img.shields.io/badge/Est._rebuild_cost-~7.03M%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
 ![effort](https://img.shields.io/badge/Est._effort-~541_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
-<sub><i>Payment, security and compliance code is 14 % of the lines and 32 % of that estimate.</i></sub>
-
 [![Visit Capibara](https://img.shields.io/badge/▶_capibara.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://capibara.fr)
 [![Forge Network](https://img.shields.io/badge/forgenet.fr-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr)
 
@@ -162,7 +153,7 @@ CRM · French invoicing (Factur-X) · Accounting with FEC export · Shop · Inve
 
 ### <img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%237C3AED&height=24" height="24" alt="" /> Forge Network &nbsp;·&nbsp; <sub>forgenet.fr</sub>
 
-*The group's own site, rebuilt this year: its products, a store with licences and downloads, server hosting and certifications.*
+*The association's website, rebuilt this year: projects, store, licences, downloads, server hosting and certifications.*
 
 ![React](https://img.shields.io/badge/React_19-000?style=flat-square&labelColor=0B0E14&logo=react&logoColor=61DAFB)
 ![React Router](https://img.shields.io/badge/React_Router_7-000?style=flat-square&labelColor=0B0E14&logo=reactrouter&logoColor=CA4245)
@@ -172,17 +163,15 @@ CRM · French invoicing (Factur-X) · Accounting with FEC export · Shop · Inve
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=flat-square&labelColor=0B0E14&logo=postgresql&logoColor=4169E1)
 ![Stripe](https://img.shields.io/badge/Stripe-000?style=flat-square&labelColor=0B0E14&logo=stripe&logoColor=635BFF)
 
-**The Cloud** rents out servers with a console, a web file manager and backups in the browser. A
-Cloud Box behaves like a small VPS — root over SSH, your own packages, everything kept across
-restarts — but it isn't a virtual machine: the sandbox refuses the privileges a normal SSH daemon
-needs, so the whole system lives in the one writable volume, runs under proot and brings its own
-SSH server. The one thing it can't do is run Docker.
+**The Cloud** rents servers that you manage from the browser: console, files and backups. A Cloud Box
+works like a small VPS, with root access over SSH, your own packages, and files that stay after a
+restart. It isn't a real virtual machine though: a normal SSH daemon can't run in the container, so
+the system runs under proot with its own SSH server. Docker doesn't work inside.
 
-**Forge Licensing** issues the licence keys for the group's software. Every answer is signed, so an
-application can verify a licence without calling home and a captured answer can't be replayed as a
-valid one. Elipse RSAI runs on it.
+**Forge Licensing** handles the licence keys for our software, including Elipse RSAI. The answers are
+signed, so an app can check its licence offline.
 
-<sub>Pages rendered on the server, ~122 KB of gzipped JavaScript on the home page · store with Stripe checkout and automatic licence delivery · downloads that open only to an active licence · OpenCoperLock deploys from its own page, and every server gets an HTTPS address · certification program (27 tracks × 4 levels × 5 real-project briefs) · news feed with RSS</sub>
+<sub>Server-rendered pages · Stripe checkout with automatic licence delivery · OpenCoperLock can be deployed from its own page · an HTTPS address for every server · certification program with 27 tracks · news feed with RSS</sub>
 
 ![models](https://img.shields.io/badge/Data_models-96-7C3AED?style=flat-square&labelColor=0B0E14)
 ![loc](https://img.shields.io/badge/LOC-~42k-22D3EE?style=flat-square&labelColor=0B0E14)
@@ -194,8 +183,6 @@ valid one. Elipse RSAI runs on it.
 
 ![cost](https://img.shields.io/badge/Est._rebuild_cost-~597k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
 ![effort](https://img.shields.io/badge/Est._effort-~46_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
-
-<sub><i>The highest written/kept ratio on this page, 2.59×: the redesign removed more code than it added.</i></sub>
 
 [![Live](https://img.shields.io/badge/▶_forgenet.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr)
 [![Console](https://img.shields.io/badge/console.forgenet.fr-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://console.forgenet.fr)
@@ -209,39 +196,33 @@ valid one. Elipse RSAI runs on it.
 
 ### <img src="https://api.iconify.design/lucide/bot.svg?color=%237C3AED&height=24" height="24" alt="" /> Marcus &nbsp;·&nbsp; <sub>marcusbot.fr</sub>
 
-<sub><img src="assets/icons/refresh-cw.svg" height="12" alt="" /> Version 2, a full rewrite, is written but not live yet; the figures here are for the version running today.</sub>
+<sub><img src="assets/icons/refresh-cw.svg" height="12" alt="" /> Version 2 is a full rewrite. It's written but not online yet, so the numbers here are for the current version.</sub>
 
-*A Discord bot that server owners extend themselves — by drawing what they want, not by writing code.*
+*A Discord bot you can extend yourself, without writing code.*
 
 ![Discord.js](https://img.shields.io/badge/Discord.js_14-000?style=flat-square&labelColor=0B0E14&logo=discord&logoColor=5865F2)
 ![Next.js](https://img.shields.io/badge/Next.js_15-000?style=flat-square&labelColor=0B0E14&logo=nextdotjs)
 ![SQLite](https://img.shields.io/badge/better--sqlite3-000?style=flat-square&labelColor=0B0E14&logo=sqlite&logoColor=003B57)
 ![Gemini](https://img.shields.io/badge/Genkit_·_Gemini_2.5-000?style=flat-square&labelColor=0B0E14&logo=googlegemini&logoColor=8E75FF)
 
-The usual bot features — 97 commands, levels, moderation with an AI pass, premium tiers — plus a
-visual editor where a module is a diagram of blocks. Nothing is compiled: the editor saves a graph
-and one interpreter walks it at runtime, so a server owner can build a ticket system or a role menu
-without touching a line of TypeScript.
+It has the usual bot features (97 commands, levels, AI moderation, premium plans) and a visual editor
+where you build your own modules with blocks. The bot runs the diagram directly, so a server owner can
+make a ticket system or a role menu without touching TypeScript.
 
-The hard part was never the editor. A button posted in a Discord channel outlives the process that
-posted it, so every component is written to the database and restored when the bot boots — without
-that, each restart leaves dead buttons in old messages. That, and the fact that Discord's limits
-(five buttons a row, five rows a message) have to be enforced in the editor rather than discovered
-by the user when the message fails to send.
+The tricky part was the buttons. A button posted in a channel has to keep working after the bot
+restarts, so buttons and menus are saved in the database and loaded again at startup. The editor also
+checks Discord's limits (five buttons per row, five rows per message) before you send anything.
 
 ![files](https://img.shields.io/badge/Files-~620-7C3AED?style=flat-square&labelColor=0B0E14)
 ![loc](https://img.shields.io/badge/LOC-~114k-22D3EE?style=flat-square&labelColor=0B0E14)
 ![cmd](https://img.shields.io/badge/Commands-97-7C3AED?style=flat-square&labelColor=0B0E14)
 ![events](https://img.shields.io/badge/Event_handlers-117-22D3EE?style=flat-square&labelColor=0B0E14)
 ![flows](https://img.shields.io/badge/AI_flows-31-7C3AED?style=flat-square&labelColor=0B0E14)
-![rework](https://img.shields.io/badge/Written_%2F_kept-2.02x-22D3EE?style=flat-square&labelColor=0B0E14)
 
 <br/>
 
 ![cost](https://img.shields.io/badge/Est._rebuild_cost-~787k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
 ![effort](https://img.shields.io/badge/Est._effort-~61_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
-
-<sub><i>Not a flattering number, and it stays: 2.02× more lines were written than survive. The visual editor was rebuilt more than once.</i></sub>
 
 [![Live](https://img.shields.io/badge/▶_marcusbot.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://marcusbot.fr)
 
@@ -254,7 +235,7 @@ by the user when the message fails to send.
 
 ### <img src="https://api.iconify.design/lucide/heart-pulse.svg?color=%237C3AED&height=24" height="24" alt="" /> Elipse RSAI &nbsp;·&nbsp; <sub>private · shipped</sub>
 
-*A field app for the health referents who follow French nurseries — on the phone, in the car, with no signal and no account.*
+*An app for the health referents who follow French nurseries. It works on a phone or a PC, without internet and without an account.*
 
 ![Flutter](https://img.shields.io/badge/Flutter_3-000?style=flat-square&labelColor=0B0E14&logo=flutter&logoColor=02569B)
 ![Dart](https://img.shields.io/badge/Dart_3-000?style=flat-square&labelColor=0B0E14&logo=dart&logoColor=0175C2)
@@ -262,21 +243,18 @@ by the user when the message fails to send.
 ![Android](https://img.shields.io/badge/Android_8%2B-000?style=flat-square&labelColor=0B0E14&logo=android&logoColor=3DDC84)
 ![Windows](https://img.shields.io/badge/Windows_10%2B-000?style=flat-square&labelColor=0B0E14&logo=windows&logoColor=0078D4)
 
-A referent covers 5 to 30 nurseries and owes each one a number of hours set by decree, split by
-quarter, and has to be able to prove it. Between two visits it gets written on a notepad, or not at
-all, and reconstructed in December. The app logs a visit in three taps, keeps four counters per
-nursery, and flags the quarter that is drifting — the quarterly minimum is the one people miss, you
-can reach the annual total and still be short on three quarters. It then writes the paperwork —
-visit reports, referral letters, care plans, annual review — as PDFs, offline.
+A referent follows 5 to 30 nurseries. A decree sets the number of hours for each one, per year and per
+quarter, and the referent has to be able to prove them. It often ends up in a notebook, to be sorted
+out in December. With the app, you log a visit in three taps, it counts the hours for each nursery and
+it warns you when a quarter is falling behind. It also writes the documents as PDFs, offline: visit
+reports, referral letters, care plans, annual review.
 
-Nothing leaves the device, and that is a consequence rather than a preference. Records naming a
-child are health data; hosting them in France requires a certification well out of reach for a
-project this size, so the hosted version was dropped and the server removed entirely. The bill lands
-on synchronisation: with no server to reconcile against, two devices sync directly over the local
-wifi, or through an encrypted file on a USB stick when the nursery network keeps them apart — which
-it often does.
+Everything stays on the device. Children's records are health data, and hosting them in France
+requires a certification that is out of reach for a project this size, so I dropped the online version.
+Two devices sync over the local wifi, or with an encrypted file on a USB stick when the nursery's
+network blocks it.
 
-<sub>Local database with sensitive fields encrypted · devices paired by QR code and a six-digit code read out loud · PDF engine written in Dart, no network · the only outbound call checks the licence and carries no data about anyone · an expired licence drops the app to read-only and never holds the records hostage</sub>
+<sub>Sensitive fields encrypted in the local database · devices paired with a QR code and a six-digit code · PDF engine written in Dart · the licence check is the only network call · with an expired licence the app becomes read-only, the data stays available</sub>
 
 ![files](https://img.shields.io/badge/Dart_files-227-7C3AED?style=flat-square&labelColor=0B0E14)
 ![loc](https://img.shields.io/badge/LOC-~107k-22D3EE?style=flat-square&labelColor=0B0E14)
@@ -290,8 +268,6 @@ it often does.
 ![cost](https://img.shields.io/badge/Est._rebuild_cost-~469k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
 ![effort](https://img.shields.io/badge/Est._effort-~36_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
-<sub><i>37k lines of tests against 70k lines of app. The rules that decide whether someone is compliant are kept apart from the interface so they can be tested on their own.</i></sub>
-
 [![Download](https://img.shields.io/badge/▶_Download-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr/telechargements/elipse)
 
 </td></tr>
@@ -303,28 +279,26 @@ it often does.
 
 ### <img src="https://api.iconify.design/lucide/castle.svg?color=%237C3AED&height=24" height="24" alt="" /> Fallended &nbsp;·&nbsp; <sub>private · playable build</sub>
 
-*A voxel arena for four kingdoms: five minutes to dig in, then an hour to break the other three hearts before they break yours.*
+*A voxel arena with four kingdoms. You get five minutes to prepare, then an hour to destroy the other three hearts.*
 
 ![Godot](https://img.shields.io/badge/Godot_4.7-000?style=flat-square&labelColor=0B0E14&logo=godotengine&logoColor=478CBF)
 ![GDScript](https://img.shields.io/badge/GDScript-000?style=flat-square&labelColor=0B0E14&logo=godotengine&logoColor=478CBF)
 ![ENet](https://img.shields.io/badge/ENet_multiplayer-000?style=flat-square&labelColor=0B0E14)
 ![Windows](https://img.shields.io/badge/Windows-000?style=flat-square&labelColor=0B0E14)
 
-Each kingdom has a heart crystal, a base, and a shaft down into caves full of ore and creatures. For
-the first five minutes no player can touch you: you mine, you fortify, you go down. Then it all
-opens — walls come down, charges go against hearts, a boss wakes at minute 35 and sides with nobody,
-a storm takes the light for the last ten minutes, and sudden death settles what's left. The map is
-generated for every match; one player hosts and the others type in the address.
+Each kingdom has a heart crystal, a base, and a shaft down to caves full of ore and creatures. Nobody
+can attack you for the first five minutes, so you mine and you fortify. After that you can break walls
+and blow up hearts. A boss wakes up at minute 35 and attacks everyone, a storm makes it dark for the
+last ten minutes, then sudden death if nobody has won yet. The map is generated for every match. One player
+hosts and the others join with the address.
 
-The choice everything else follows from: **solo is the server**. Godot runs a single-player game as
-a server without a line of networking code, so there was never an "add multiplayer later" step —
-every rule was written once, on the server, from the start. The price is where the bugs hide. In
-solo the server *is* the player, so anything decided on the wrong side of the network passes every
-test: a client took fall damage on a hay bale the host landed on safely, and the death screen came
-up twice, but only on the machine that wasn't hosting. The checks that count now load the real
-game, and one of them starts a second copy and connects the two.
+**Single-player runs on the same server code as multiplayer.** Godot allows it without any network
+code, so every rule was written once, on the server side. But some bugs never show up when you play
+alone: a client took fall damage on a hay bale while the host didn't, and the death screen appeared
+twice, only for players who weren't hosting. The important tests now start the real game, and one of
+them starts a second copy and connects the two.
 
-<sub>70-minute matches, 2 to 16 players · each machine owns its player's position and the server clamps what it claims · other players are drawn about a tenth of a second behind, a delay sized from the connection's own jitter, so they don't stutter on a poor line · a custom skin crosses the network once, keyed on its content, so nobody downloads a picture they already have · Minecraft resource packs drop in · controller support</sub>
+<sub>70-minute matches, 2 to 16 players · the server checks the positions sent by each player · smooth movement on slow connections · custom skins · Minecraft resource packs · controller support</sub>
 
 ![files](https://img.shields.io/badge/GDScript_files-379-7C3AED?style=flat-square&labelColor=0B0E14)
 ![loc](https://img.shields.io/badge/LOC-~307k-22D3EE?style=flat-square&labelColor=0B0E14)
@@ -336,8 +310,6 @@ game, and one of them starts a second copy and connects the two.
 
 ![cost](https://img.shields.io/badge/Est._rebuild_cost-~982k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
 ![effort](https://img.shields.io/badge/Est._effort-~76_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
-
-<sub><i>More code checks the game than is the game: 161k lines of tests, labs and benchmarks against 141k lines of game.</i></sub>
 
 [![Play](https://img.shields.io/badge/▶_fallended.forgenet.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://fallended.forgenet.fr)
 [![Download](https://img.shields.io/badge/Download_%C2%B7_Windows-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://fallended.forgenet.fr/#dl)
@@ -351,27 +323,25 @@ game, and one of them starts a second copy and connects the two.
 
 ### <img src="assets/icons/swords.svg" height="24" alt="" /> Knockisle &nbsp;·&nbsp; <sub>private · free download</sub>
 
-*A platform fighter on floating islands: the more you get hit, the further you fly. One to four players, on one screen or online.*
+*A platform fighter on floating islands, for one to four players, on the same screen or online.*
 
 ![Godot](https://img.shields.io/badge/Godot_4.8-000?style=flat-square&labelColor=0B0E14&logo=godotengine&logoColor=478CBF)
 ![GDScript](https://img.shields.io/badge/GDScript-000?style=flat-square&labelColor=0B0E14&logo=godotengine&logoColor=478CBF)
 ![netfox](https://img.shields.io/badge/netfox_·_noray-000?style=flat-square&labelColor=0B0E14)
 ![Windows](https://img.shields.io/badge/Windows-000?style=flat-square&labelColor=0B0E14)
 
-There is no health bar to drain. Every hit raises a percentage, and the higher it climbs the further
-the next one throws you; leave the screen and you lose a life. Twelve fighters, each with their own
-weapons and ultimate, on five islands that join in: windmill sails you can stand on, a beam that cuts
-across the bridge, lava bombs, platforms hung from a flying ship. One player hosts and sends a code,
-no account needed, and bots fill the empty seats.
+Each hit raises your percentage, and the higher it is, the further you fly. If you leave the screen,
+you lose a life. There are twelve fighters, each with their own weapons and ultimate, and five arenas
+with their own traps: windmill blades you can stand on, a beam across the bridge, lava bombs, platforms
+hanging from a flying ship. To play online, one player hosts and sends a code to the others. There's no
+account to create, and bots can fill the empty places.
 
-The choice everything else follows from: **a match contains no decimals**. Online, each machine plays
-ahead on a guess of what the others are pressing, then rewinds and replays when the guess was wrong.
-That only works if every machine reaches exactly the same result, so the whole match is one array of
-integers, Godot's own physics is left out of the fight, and a test fails if a floating-point number
-turns up in the match code. What it buys is a thin connection: mostly the buttons pressed, plus a full
-copy of the match ten times a second to catch any drift.
+**Fights are calculated with whole numbers only.** Online, each computer guesses what the other players
+will do and corrects itself when it's wrong. For that to work they all have to get exactly the same
+result, and decimals can vary from one computer to another. So the fights don't use Godot's physics,
+and a test fails if a decimal ends up in that code.
 
-<sub>Tournaments from 4 to 16 players, where each online duel is refereed by one of its two players rather than by the host · ten seconds to come back after a dropped connection · eight-lesson tutorial and a training mode that shows what each hit reaches · 60 fps on a laptop without a dedicated graphics card · French and English, remappable keys, large text, colour-blind colours · if the host leaves, the match ends · pictures, voices and music are AI-generated</sub>
+<sub>Tournaments from 4 to 16 players, online or against bots · ten seconds to come back after a disconnection · eight-lesson tutorial and training mode · 60 fps on a laptop without a dedicated graphics card · French and English, remappable keys, large text, colour-blind mode · the match ends if the host leaves · images, voices and music are AI-generated</sub>
 
 ![files](https://img.shields.io/badge/GDScript_files-63-7C3AED?style=flat-square&labelColor=0B0E14)
 ![loc](https://img.shields.io/badge/LOC-~18k-22D3EE?style=flat-square&labelColor=0B0E14)
@@ -385,7 +355,7 @@ copy of the match ten times a second to catch any drift.
 ![cost](https://img.shields.io/badge/Est._rebuild_cost-~121k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
 ![effort](https://img.shields.io/badge/Est._effort-~9_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
-<sub><i>First playable on 22 December 2026, version 0.9.1 four days later. The count leaves out the networking add-ons, which I didn't write.</i></sub>
+<sub><i>The networking add-ons (netfox and noray) aren't mine and aren't counted.</i></sub>
 
 [![Play](https://img.shields.io/badge/▶_knockisle.forgenet.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://knockisle.forgenet.fr)
 [![Download](https://img.shields.io/badge/Download_%C2%B7_Windows-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr/telechargements/knockisle)
@@ -399,27 +369,23 @@ copy of the match ten times a second to catch any drift.
 
 ### <img src="https://api.iconify.design/lucide/flag.svg?color=%237C3AED&height=24" height="24" alt="" /> Guildy &nbsp;·&nbsp; <sub>source available · server-side mod</sub>
 
-*Cooperative survival for Minecraft guilds: plant a flag, hold the base through the night, and put the villagers to work.*
+*A co-op survival mod for Minecraft, with guilds, territories, hordes at night and villagers that work.*
 
 ![Java](https://img.shields.io/badge/Java_25-000?style=flat-square&labelColor=0B0E14&logo=openjdk&logoColor=white)
 ![Fabric](https://img.shields.io/badge/Fabric_·_Minecraft_26.3-000?style=flat-square&labelColor=0B0E14)
 ![Gradle](https://img.shields.io/badge/Gradle-000?style=flat-square&labelColor=0B0E14&logo=gradle&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit_5-000?style=flat-square&labelColor=0B0E14&logo=junit5&logoColor=25A162)
 
-A guild founds its base with a flag, the heart it has to defend, and grows its land chunk by chunk
-with more flags. Every night a horde comes for that heart, drawn from seven themes and a little
-harder each time, with elites and a boss under its own bar; some nights are blood nights. In
-between, the villagers work: they sort the chests, dig a real mine down a spiral staircase, and
-raise a `.schem` or `.litematic` from the guild's storage, crafting, smelting or harvesting
-whatever is missing.
+A guild places a flag to start its base, then claims more land with other flags. Every night a horde
+attacks the base. It gets harder over time, with elites, bosses and sometimes a blood night. The
+villagers work for the guild: they sort the chests, dig a real mine, and build a `.schem` or a
+`.litematic` with what's in storage, crafting what's missing.
 
-The choice everything else follows from: **nothing to install on the player's side**. The mod runs
-on the server alone, so players join with the unmodded game, and every screen is built from what
-vanilla Minecraft can already show: chest menus, titles, the action bar, boss bars, clickable chat.
-The one thing that can't be done that way is a new look — the unique weapons only get their own
-textures through an optional resource pack, and they play the same without it.
+**Players don't have to install anything.** The mod only runs on the server, so the menus use what
+Minecraft can already display: chests, titles, boss bars and clickable chat. There is an optional
+resource pack for the textures of the unique weapons.
 
-<sub>Guild levels up to 100 · 8 ruins in the Overworld and the Nether, each with a boss that comes back harder · unique weapons with serial numbers, never dealt twice to the same guild · 19 single-use spell scrolls · every setting in commented JSON5, reloaded without a restart · LuckPerms permissions</sub>
+<sub>Guild levels up to 100 · 8 ruins with a boss · unique weapons, a guild never gets the same one twice · 19 spell scrolls · settings in commented JSON5 files, reloaded without a restart · LuckPerms permissions</sub>
 
 ![files](https://img.shields.io/badge/Java_files-852-7C3AED?style=flat-square&labelColor=0B0E14)
 ![loc](https://img.shields.io/badge/LOC-~183k-22D3EE?style=flat-square&labelColor=0B0E14)
@@ -433,8 +399,6 @@ textures through an optional resource pack, and they play the same without it.
 ![cost](https://img.shields.io/badge/Est._rebuild_cost-~927k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
 ![effort](https://img.shields.io/badge/Est._effort-~71_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
-<sub><i>259 of the 1,197 tests are GameTests: they boot a real Minecraft server and check the mod inside a test world.</i></sub>
-
 [![Code](https://img.shields.io/badge/▶_Source_code-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://github.com/softpython2884/Guildy)
 [![Download](https://img.shields.io/badge/Download_%C2%B7_latest_release-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://github.com/softpython2884/Guildy/releases/latest)
 
@@ -443,7 +407,7 @@ textures through an optional resource pack, and they play the same without it.
 
 <br/>
 
-### <img src="https://api.iconify.design/lucide/calculator.svg?color=%237C3AED&height=24" height="24" alt="" />&nbsp; Where those estimates come from
+### <img src="https://api.iconify.design/lucide/calculator.svg?color=%237C3AED&height=24" height="24" alt="" />&nbsp; About the estimates
 
 | Project | Lines counted | Effort | Rebuild cost | Written / kept |
 |:---|---:|---:|---:|---:|
@@ -456,13 +420,11 @@ textures through an optional resource pack, and they play the same without it.
 | **OpenCoperLock** | 29 105 | 10 person-months | ~134 k€ | 1.12× |
 | **Knockisle** | 29 508 | 9 person-months | ~121 k€ | 1.10× |
 
-<sub><b>Not money anyone spent.</b> <i>These estimate what it would cost to <b>rebuild</b> each project from scratch with a senior team at the 2026 French senior rate (~650 €/day) — and they are computed rather than guessed. The script is <a href="tools/estimate.py"><code>tools/estimate.py</code></a> and it runs on any of these repositories.</i></sub>
+<sub>Nobody paid these amounts. They are an estimate of what it would cost to rebuild each project from scratch with a senior team, at about 650 € a day. I calculate them with <a href="tools/estimate.py"><code>tools/estimate.py</code></a>.</sub>
 
-<sub><b>How.</b> <i>Every file is sorted into a zone — payment, security, compliance, integrations, business logic, interface, data model, infrastructure, tests, docs — and each zone carries its own lines-per-hour rate, because billing code with idempotency, webhooks and reconciliation does not cost what CRUD costs. Blank lines cost nothing, and a comment is billed at the documentation rate rather than at the rate of the code it explains. A game is sorted with its own table, one for Godot and one for Minecraft mods: it has no billing or compliance code, and those keywords would only misfile it — "verify" would put 77 test gates under security, and "merchant" a travelling trader under billing. Git history then adds what was written and later rewritten or thrown away, since abandoned work took the same time, and an overhead factor covers what leaves no file behind: architecture, deployment, operations.</i></sub>
+<sub>The script sorts the files by type (payments, security, interface, tests, docs...) and each type has its own speed in lines per hour, because billing code takes longer to write than a form. Blank lines don't count. Code that was written and then deleted counts for half, and 20 % is added for architecture, deployment and operations.</sub>
 
-<sub><b>A person-month</b> <i>is one person working full time for one month. It is a unit of effort, not a headcount — 541 person-months is roughly what a team of ~135 delivers in four months.</i></sub>
-
-<sub><b>Three caveats.</b> <i>The productivity assumption sits at the optimistic end of the published 10–20 lines/hour range, so if these figures are wrong they are low rather than high. On Capibara, payment, security and compliance code is 14 % of the lines but 32 % of the estimate — which is exactly why a flat average would have been worthless here. And Fallended's git history starts with a backup of the whole project on 17 September 2026, so its written/kept ratio can't be measured and its estimate carries almost no rework — one more reason it errs low.</i></sub>
+<sub>A person-month is one person working full time for a month, so 541 person-months is about 45 people for a year. "Written / kept" compares all the lines ever written with the ones still there. Fallended has no ratio because its git history starts with a backup of the whole project.</sub>
 
 </div>
 
@@ -470,7 +432,7 @@ textures through an optional resource pack, and they play the same without it.
 
 ## <img src="https://api.iconify.design/lucide/package-open.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; More public repositories
 
-> Experiments, tools and weekend builds. Smaller, and that's the point.
+> Smaller projects, tools and experiments.
 
 <div align="center">
 
@@ -480,9 +442,8 @@ textures through an optional resource pack, and they play the same without it.
 
 #### <img src="https://api.iconify.design/lucide/brain.svg?color=%237C3AED&height=20" height="20" alt="" /> [Gemini-Assistant](https://github.com/softpython2884/Gemini-Assistant)
 
-A clipboard assistant that stays in the background. A hotkey grabs the selection from whatever
-application is in front, sends it to Gemini and pastes the answer at the cursor — falling back to
-another model when a quota runs out.
+A clipboard assistant that runs in the background. Select some text in any app, press a hotkey, and
+Gemini's answer is pasted at your cursor. It switches to another model when a quota runs out.
 
 ![Python](https://img.shields.io/badge/Python-000?style=flat-square&labelColor=0B0E14&logo=python&logoColor=3776AB)
 ![Gemini](https://img.shields.io/badge/Google_Gemini-000?style=flat-square&labelColor=0B0E14&logo=googlegemini&logoColor=8E75FF)
@@ -494,9 +455,9 @@ another model when a quota runs out.
 
 #### <img src="https://api.iconify.design/lucide/link.svg?color=%237C3AED&height=20" height="20" alt="" /> [NightSlavery](https://github.com/softpython2884/NightSlavery)
 
-A Minecraft Fabric mod (1.21, Java 21) inspired by *Kenshi*: capture built as a state machine —
-free, knocked out, imprisoned, enslaved — with cages, a control scepter, escapes, rebellions, and
-gamerule switches so it can't be used to grief a server.
+A Minecraft Fabric mod (1.21, Java 21) inspired by *Kenshi*. Players can be knocked out, imprisoned and
+enslaved, with cages, a control scepter, escapes and rebellions. Gamerules let the admin limit it so
+nobody uses it for griefing.
 
 ![Java](https://img.shields.io/badge/Java_21-000?style=flat-square&labelColor=0B0E14&logo=openjdk&logoColor=white)
 ![Fabric](https://img.shields.io/badge/Fabric_·_MC_1.21-000?style=flat-square&labelColor=0B0E14)
@@ -510,9 +471,9 @@ gamerule switches so it can't be used to grief a server.
 
 #### <img src="assets/icons/aperture.svg" height="20" alt="" /> [SinkLink](https://github.com/softpython2884/SinkLink)
 
-A photo editor that runs entirely in the browser: the ease of Snapseed with the precision of a raw
-developer. Point, brush and gradient local edits, curves, HDR, depth of field — rendered with WebGL 2
-shaders, no framework, and the photo never leaves the machine.
+A photo editor that runs in the browser. It's as easy to use as Snapseed, with the finer settings of a
+photo development app: local edits, curves, HDR, depth of field. Written in plain JavaScript and
+WebGL 2, and your photos never leave your computer.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat-square&labelColor=0B0E14&logo=javascript&logoColor=F7DF1E)
 ![WebGL](https://img.shields.io/badge/WebGL_2-000?style=flat-square&labelColor=0B0E14&logo=webgl&logoColor=white)
@@ -524,9 +485,9 @@ shaders, no framework, and the photo never leaves the machine.
 
 #### <img src="https://api.iconify.design/lucide/sliders-horizontal.svg?color=%237C3AED&height=20" height="20" alt="" /> StreamDeck utilities
 
-Gaming and office setups need different mice and different speakers. Two PowerShell scripts on one
-key: **MouseMode** swaps the Windows pointer profile, **AudioSwitcher** changes the default output
-*and* moves every running application onto the new device.
+Two PowerShell scripts for a StreamDeck, to switch between a gaming and an office setup. **MouseMode**
+changes the Windows mouse settings. **AudioSwitcher** changes the audio output, including for the apps
+that are already running.
 
 ![PowerShell](https://img.shields.io/badge/PowerShell-000?style=flat-square&labelColor=0B0E14&logo=powershell&logoColor=5391FE)
 
@@ -595,7 +556,7 @@ key: **MouseMode** swaps the Windows pointer profile, **AudioSwitcher** changes 
 
 ---
 
-## <img src="https://api.iconify.design/lucide/languages.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; What I actually write
+## <img src="https://api.iconify.design/lucide/languages.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; Languages by lines of code
 
 <div align="center">
 
@@ -609,7 +570,7 @@ key: **MouseMode** swaps the Windows pointer profile, **AudioSwitcher** changes 
 ![Prisma](https://img.shields.io/badge/Prisma-0.6_%25-2D3748?style=flat-square&labelColor=0B0E14)
 ![Shell](https://img.shields.io/badge/Shell-0.6_%25-4EAA25?style=flat-square&labelColor=0B0E14)
 
-<sub><i>Counted across the eleven repositories behind this page — <b>2 352 221 lines</b>, private ones included. Re-derive it with <a href="tools/languages.py"><code>tools/languages.py</code></a>. A GitHub language graph would only see the public repos, which is the smaller half.</i></sub>
+<sub>Counted on eleven of my repositories, private ones included: <b>2 352 221 lines</b>. The script is <a href="tools/languages.py"><code>tools/languages.py</code></a>.</sub>
 
 </div>
 
@@ -637,7 +598,7 @@ key: **MouseMode** swaps the Windows pointer profile, **AudioSwitcher** changes 
 
 <br/>
 
-<sub><b>How to read these scores?</b> <i>Each score (out of 10) measures a concrete ability — not theory learned by heart. It reflects the ability to write clean, maintainable code and to handle a production deployment autonomously. Assessments are carried out and approved by Forge Network on the basis of real, delivered projects.</i></sub>
+<sub>Each score is out of 10. Forge Network gives them after reviewing real projects that were delivered.</sub>
 
 <br/>
 
