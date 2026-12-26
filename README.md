@@ -25,13 +25,15 @@ association that publishes the projects on this page.
 I work on the whole stack: the database, the API, the interface, and the Debian server it all runs on
 (nginx, Docker, PM2, certificates, backups).
 
+This page is just what I've built so far. Have a look, and judge for yourself.
+
 ```javascript
 const nightFury = {
-  role:    ["Full-Stack", "SysAdmin", "Data Eng"],
+  role:    ["Full-Stack", "SysAdmin"],
   founder: "Forge Network · forgenet.fr",
   stack:   ["TypeScript", "Next.js", "React", "Node", "Dart", "Godot", "PostgreSQL", "Docker", "Linux"],
   now:     ["Capibara (SaaS suite)", "Knockisle (platform fighter)"],
-  learning:"Scala & high-performance JVM systems",
+  learning:"Scala",
 };
 ```
 
@@ -91,7 +93,7 @@ than one server, the docs explain how to add Redis and BullMQ.
 
 ---
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; Flagship Work
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; Main projects
 
 > Four systems in production, two games and a Minecraft mod. The mod's code is public. The rest is
 > private (client work, products that are sold, games whose code isn't ready to be published), so the
@@ -575,38 +577,6 @@ that are already running.
 ![Shell](https://img.shields.io/badge/Shell-0.6_%25-4EAA25?style=flat-square&labelColor=0B0E14)
 
 <sub>Counted on eleven of my repositories, private ones included: <b>2 352 221 lines</b>. The script is <a href="tools/languages.py"><code>tools/languages.py</code></a>.</sub>
-
-</div>
-
----
-
-## <img src="https://api.iconify.design/lucide/badge-check.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; Certified
-
-<div align="center">
-
-[![Forge Network Certified](https://img.shields.io/badge/Forge_Network_Certified-Ma%C3%AEtrise_Full--Stack_%C2%B7_DevOps_%C2%B7_Syst%C3%A8mes-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr/verify/OPUS-2026-Z26F2D)
-
-<br/>
-
-![Frontend](https://img.shields.io/badge/Frontend_%C2%B7_React_%2F_Vue_%2F_Next.js_%2F_TypeScript-8%2F10-22D3EE?style=flat-square&labelColor=0B0E14)
-
-![Backend](https://img.shields.io/badge/Backend_%C2%B7_Node.js_%2F_REST_APIs_%2F_Next.js-9%2F10-7C3AED?style=flat-square&labelColor=0B0E14)
-
-![DevOps](https://img.shields.io/badge/DevOps_%C2%B7_Git_%2F_GitHub_%2F_CI--CD-10%2F10-22D3EE?style=flat-square&labelColor=0B0E14)
-
-![Systems](https://img.shields.io/badge/Systems_%26_network_%C2%B7_Linux_%2F_Windows_%2F_GCP-10%2F10-7C3AED?style=flat-square&labelColor=0B0E14)
-
-![Databases](https://img.shields.io/badge/Databases_%C2%B7_SQL_%2F_Prisma_%2F_PostgreSQL_%2F_MariaDB_%2F_Redis-9%2F10-22D3EE?style=flat-square&labelColor=0B0E14)
-
-![SEO](https://img.shields.io/badge/Technical_SEO_%26_web_performance-10%2F10-7C3AED?style=flat-square&labelColor=0B0E14)
-
-<br/>
-
-<sub>Each score is out of 10. Forge Network gives them after reviewing real projects that were delivered.</sub>
-
-<br/>
-
-<sub>Verifiable at <a href="https://forgenet.fr/verify/OPUS-2026-Z26F2D">forgenet.fr/verify/OPUS-2026-Z26F2D</a></sub>
 
 </div>
 
