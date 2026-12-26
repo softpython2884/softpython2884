@@ -56,7 +56,9 @@ def count_repo(path):
     for root, dirs, files in os.walk(path):
         rel_root = os.path.relpath(root, path)
         parents = [] if rel_root == "." else rel_root.split(os.sep)
-        dirs[:] = [d for d in dirs if not excluded_dir(parents, d)]
+        dirs[:] = [d for d in dirs if not excluded_dir(parents, d)
+                   # Extensions d'un projet Godot : écrites par d'autres.
+                   and not (d == "addons" and "project.godot" in files)]
         for name in files:
             lang = LANGUAGES.get(os.path.splitext(name)[1].lower())
             if lang is None:

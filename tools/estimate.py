@@ -14,7 +14,7 @@ Quatre apports par rapport à une estimation au doigt mouillé :
   3. CHURN git            -> le code écrit puis jeté/réécrit a coûté aussi.
   4. TYPES DE COMMITS     -> part de feature / debug / doc / refonte.
 
-Un dépôt Godot (project.godot à la racine) est trié avec sa propre table de
+Un dépôt Godot (project.godot à la racine ou dans game/) est trié avec sa propre table de
 zones : voir GODOT_ZONES plus bas, et pourquoi. Un mod Minecraft Fabric
 (src/main/resources/fabric.mod.json) aussi : voir MOD_ZONES.
 
@@ -117,7 +117,7 @@ GENERATED = re.compile(
 COMPILED = [(k, lbl, loc_h, re.compile(pat)) for k, lbl, loc_h, pat in ZONES]
 
 # --------------------------------------------------------------------------
-# 1bis. Projets Godot — détectés par un project.godot à la racine du dépôt.
+# 1bis. Projets Godot — détectés par un project.godot à la racine ou dans game/.
 #   Les zones à mots-clés ci-dessus décrivent un logiciel de gestion : argent,
 #   authentification, conformité, services externes. Un jeu n'en contient pas,
 #   et leurs mots-clés y tombent à faux : « verify » y rangeait 77 bancs de test
@@ -145,7 +145,10 @@ COMPILED_GODOT = [(k, re.compile(pat)) for k, pat in GODOT_ZONES]
 # Produit par l'éditeur ou par un outil, ou venu de tiers : jamais compté.
 GENERATED_GODOT = re.compile(
     r"\.(uid|import|log)$|"          # un .uid par script, un .import par asset
-    r"(^|/)files/(pack|sounds)/"      # packs de ressources et sons de tiers
+    r"(^|/)files/(pack|sounds)/|"     # packs de ressources et sons de tiers
+    r"(^|/)addons/|"                  # extensions installées, écrites par d'autres
+    r"(^|/)assets/.*\.json$|"         # planches et découpes sorties d'un script
+    r"(^|/)tools/budget\.json$"       # journal des appels payants
 )
 
 
@@ -176,7 +179,7 @@ GENERATED_MOD = re.compile(
 
 
 def detect_profile(repo: str) -> str:
-    if os.path.isfile(os.path.join(repo, "project.godot")):
+    if any(os.path.isfile(os.path.join(repo, d, "project.godot")) for d in ("", "game")):
         return "godot"
     if os.path.isfile(os.path.join(repo, "src", "main", "resources", "fabric.mod.json")):
         return "mod"

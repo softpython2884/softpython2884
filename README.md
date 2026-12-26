@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0E14,100:1B2A4A&height=210&section=header&text=NightFury&fontColor=ffffff&fontSize=66&fontAlignY=34&desc=Full-Stack%20%C2%B7%20SysAdmin%20%C2%B7%20OS%20Builder&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="NightFury" />
 
 <a href="https://forgenet.fr">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=800&lines=Founder+%40+Forge+Network+%E2%80%94+forgenet.fr;Multi-tenant+SaaS+%C2%B7+one+database+schema+per+customer;~20+apps+in+production+%C2%B7+345+models+%C2%B7+fr%2Fen%2Fes%2Fde;TypeScript+%C2%B7+Flutter+%C2%B7+Godot+%C2%B7+PostgreSQL+%C2%B7+Docker+%C2%B7+Debian" alt="What I do" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=800&lines=Founder+%40+Forge+Network+%E2%80%94+forgenet.fr;Multi-tenant+SaaS+%C2%B7+one+database+schema+per+customer;~20+apps+in+production+%C2%B7+445+models+%C2%B7+fr%2Fen%2Fes%2Fde;TypeScript+%C2%B7+Flutter+%C2%B7+Godot+%C2%B7+PostgreSQL+%C2%B7+Docker+%C2%B7+Debian" alt="What I do" />
 </a>
 
 <br/>
@@ -32,7 +32,7 @@ const nightFury = {
   role:    ["Full-Stack", "SysAdmin", "Data Eng", "OS Builder"],
   founder: "Forge Network · forgenet.fr",
   stack:   ["TypeScript", "Next.js", "React", "Node", "Dart", "Godot", "PostgreSQL", "Docker", "Linux"],
-  now:     ["Capibara (SaaS suite)", "Fallended (voxel arena)"],
+  now:     ["Capibara (SaaS suite)", "Knockisle (platform fighter)"],
   learning:"Scala & high-performance JVM systems",
 };
 ```
@@ -75,14 +75,14 @@ Redis/BullMQ documented as the upgrade for horizontal scale instead of required 
 <sub>Antivirus scanning on upload · WebDAV mounting · personal-token REST API · desktop right-click integration · one-click self-update from GitHub · architecture, security policy and a candid threat model in `docs/`</sub>
 
 ![arch](https://img.shields.io/badge/Architecture-pnpm_monorepo-7C3AED?style=flat-square&labelColor=0B0E14)
-![files](https://img.shields.io/badge/TS_files-~148-22D3EE?style=flat-square&labelColor=0B0E14)
+![files](https://img.shields.io/badge/TS_files-~153-22D3EE?style=flat-square&labelColor=0B0E14)
 ![enc](https://img.shields.io/badge/At_rest-AES--256--GCM-7C3AED?style=flat-square&labelColor=0B0E14)
 ![hash](https://img.shields.io/badge/Passwords-Argon2id-22D3EE?style=flat-square&labelColor=0B0E14)
 ![license](https://img.shields.io/badge/License-AGPL_v3-7C3AED?style=flat-square&labelColor=0B0E14)
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~130k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Est._rebuild_cost-~134k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
 ![effort](https://img.shields.io/badge/Est._effort-~10_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 [![Repo](https://img.shields.io/badge/▶_Read_the_source-181717?style=for-the-badge&labelColor=0B0E14&logo=github)](https://github.com/softpython2884/OpenCoperLock)
@@ -97,8 +97,8 @@ Redis/BullMQ documented as the upgrade for horizontal scale instead of required 
 
 ## <img src="https://api.iconify.design/lucide/rocket.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; Flagship Work
 
-> Four systems in production, a game and a Minecraft mod. The mod's code is public; the other five
-> are private — client work, products that are sold, and a game whose source isn't ready to
+> Four systems in production, two games and a Minecraft mod. The mod's code is public; the other six
+> are private — client work, products that are sold, and games whose source isn't ready to
 > publish — so their links go to the live product or the download, and the numbers come from the
 > repositories.
 
@@ -128,27 +128,27 @@ from its own domain.
 The isolation is structural rather than a filter: **every customer gets its own copy of the database
 schema**, so one company's data can't turn up in another's query even if a `WHERE` clause is
 forgotten. What it costs is honest to state — a schema change has to be replayed on every customer,
-which is where the 249 tenant migrations come from, and why a deployment stops instead of running
+which is where the 332 tenant migrations come from, and why a deployment stops instead of running
 new code against a database that hasn't caught up.
 
-CRM · French invoicing (Factur-X) · Accounting with FEC export · Shop · Inventory · Purchasing · Planning · Support · Projects · HR · Training · Blog · Newsletter · Chat · Wiki & storage
+CRM · French invoicing (Factur-X) · Accounting with FEC export · Shop · Inventory · Manufacturing · Purchasing · Planning & bookings · E-signature · Support · Projects · HR · Training · Blog · Newsletter · Chat · Wiki & storage
 
 <sub>Permissions are re-read from the database on every call rather than trusted from the session · Meilisearch, MinIO, a mail server with webmail, self-hosted video and a Stripe Connect marketplace each run as their own container · Not multi-region and not one database per client: a single Postgres holds them all, and scaling past one machine is a known open problem rather than a solved one.</sub>
 
-![files](https://img.shields.io/badge/TS_files-~4%2C960-7C3AED?style=flat-square&labelColor=0B0E14)
-![loc](https://img.shields.io/badge/LOC-~911k-22D3EE?style=flat-square&labelColor=0B0E14)
-![models](https://img.shields.io/badge/Data_models-345-7C3AED?style=flat-square&labelColor=0B0E14)
-![migrations](https://img.shields.io/badge/Tenant_migrations-249-22D3EE?style=flat-square&labelColor=0B0E14)
-![tests](https://img.shields.io/badge/Tests-21%2C000%2B-7C3AED?style=flat-square&labelColor=0B0E14)
+![files](https://img.shields.io/badge/TS_files-~7%2C170-7C3AED?style=flat-square&labelColor=0B0E14)
+![loc](https://img.shields.io/badge/LOC-~1.42M-22D3EE?style=flat-square&labelColor=0B0E14)
+![models](https://img.shields.io/badge/Data_models-445-7C3AED?style=flat-square&labelColor=0B0E14)
+![migrations](https://img.shields.io/badge/Tenant_migrations-332-22D3EE?style=flat-square&labelColor=0B0E14)
+![tests](https://img.shields.io/badge/Tests-31%2C500%2B-7C3AED?style=flat-square&labelColor=0B0E14)
 ![langs](https://img.shields.io/badge/Locales-fr_en_es_de-22D3EE?style=flat-square&labelColor=0B0E14)
 ![svc](https://img.shields.io/badge/Docker_services-23-7C3AED?style=flat-square&labelColor=0B0E14)
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~4.47M%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Est._effort-~344_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Est._rebuild_cost-~7.03M%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Est._effort-~541_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
-<sub><i>Payment, security and compliance code is 12 % of the lines and 28 % of that estimate.</i></sub>
+<sub><i>Payment, security and compliance code is 14 % of the lines and 32 % of that estimate.</i></sub>
 
 [![Visit Capibara](https://img.shields.io/badge/▶_capibara.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://capibara.fr)
 [![Forge Network](https://img.shields.io/badge/forgenet.fr-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr)
@@ -192,7 +192,7 @@ valid one. Elipse RSAI runs on it.
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~595k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Est._rebuild_cost-~597k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
 ![effort](https://img.shields.io/badge/Est._effort-~46_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 <sub><i>The highest written/kept ratio on this page, 2.59×: the redesign removed more code than it added.</i></sub>
@@ -229,7 +229,7 @@ that, each restart leaves dead buttons in old messages. That, and the fact that 
 (five buttons a row, five rows a message) have to be enforced in the editor rather than discovered
 by the user when the message fails to send.
 
-![files](https://img.shields.io/badge/Files-~616-7C3AED?style=flat-square&labelColor=0B0E14)
+![files](https://img.shields.io/badge/Files-~620-7C3AED?style=flat-square&labelColor=0B0E14)
 ![loc](https://img.shields.io/badge/LOC-~114k-22D3EE?style=flat-square&labelColor=0B0E14)
 ![cmd](https://img.shields.io/badge/Commands-97-7C3AED?style=flat-square&labelColor=0B0E14)
 ![events](https://img.shields.io/badge/Event_handlers-117-22D3EE?style=flat-square&labelColor=0B0E14)
@@ -238,8 +238,8 @@ by the user when the message fails to send.
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~783k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Est._effort-~60_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Est._rebuild_cost-~787k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Est._effort-~61_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 <sub><i>Not a flattering number, and it stays: 2.02× more lines were written than survive. The visual editor was rebuilt more than once.</i></sub>
 
@@ -278,19 +278,19 @@ it often does.
 
 <sub>Local database with sensitive fields encrypted · devices paired by QR code and a six-digit code read out loud · PDF engine written in Dart, no network · the only outbound call checks the licence and carries no data about anyone · an expired licence drops the app to read-only and never holds the records hostage</sub>
 
-![files](https://img.shields.io/badge/Dart_files-218-7C3AED?style=flat-square&labelColor=0B0E14)
-![loc](https://img.shields.io/badge/LOC-~100k-22D3EE?style=flat-square&labelColor=0B0E14)
-![screens](https://img.shields.io/badge/Screens-52-7C3AED?style=flat-square&labelColor=0B0E14)
-![tests](https://img.shields.io/badge/Test_files-89-22D3EE?style=flat-square&labelColor=0B0E14)
+![files](https://img.shields.io/badge/Dart_files-227-7C3AED?style=flat-square&labelColor=0B0E14)
+![loc](https://img.shields.io/badge/LOC-~107k-22D3EE?style=flat-square&labelColor=0B0E14)
+![screens](https://img.shields.io/badge/Screens-53-7C3AED?style=flat-square&labelColor=0B0E14)
+![tests](https://img.shields.io/badge/Test_files-94-22D3EE?style=flat-square&labelColor=0B0E14)
 ![targets](https://img.shields.io/badge/Targets-Android_%26_Windows-7C3AED?style=flat-square&labelColor=0B0E14)
-![version](https://img.shields.io/badge/Version-1.9.2-22D3EE?style=flat-square&labelColor=0B0E14)
+![version](https://img.shields.io/badge/Version-1.10.0-22D3EE?style=flat-square&labelColor=0B0E14)
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~441k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Est._effort-~34_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Est._rebuild_cost-~469k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Est._effort-~36_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
-<sub><i>34k lines of tests against 66k lines of app. The rules that decide whether someone is compliant are kept apart from the interface so they can be tested on their own.</i></sub>
+<sub><i>37k lines of tests against 70k lines of app. The rules that decide whether someone is compliant are kept apart from the interface so they can be tested on their own.</i></sub>
 
 [![Download](https://img.shields.io/badge/▶_Download-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr/telechargements/elipse)
 
@@ -345,6 +345,54 @@ game, and one of them starts a second copy and connects the two.
 </td></tr>
 </table>
 
+<!-- ============== KNOCKISLE ============== -->
+<table>
+<tr><td width="850" align="center">
+
+### <img src="assets/icons/swords.svg" height="24" alt="" /> Knockisle &nbsp;·&nbsp; <sub>private · free download</sub>
+
+*A platform fighter on floating islands: the more you get hit, the further you fly. One to four players, on one screen or online.*
+
+![Godot](https://img.shields.io/badge/Godot_4.8-000?style=flat-square&labelColor=0B0E14&logo=godotengine&logoColor=478CBF)
+![GDScript](https://img.shields.io/badge/GDScript-000?style=flat-square&labelColor=0B0E14&logo=godotengine&logoColor=478CBF)
+![netfox](https://img.shields.io/badge/netfox_·_noray-000?style=flat-square&labelColor=0B0E14)
+![Windows](https://img.shields.io/badge/Windows-000?style=flat-square&labelColor=0B0E14)
+
+There is no health bar to drain. Every hit raises a percentage, and the higher it climbs the further
+the next one throws you; leave the screen and you lose a life. Twelve fighters, each with their own
+weapons and ultimate, on five islands that join in: windmill sails you can stand on, a beam that cuts
+across the bridge, lava bombs, platforms hung from a flying ship. One player hosts and sends a code,
+no account needed, and bots fill the empty seats.
+
+The choice everything else follows from: **a match contains no decimals**. Online, each machine plays
+ahead on a guess of what the others are pressing, then rewinds and replays when the guess was wrong.
+That only works if every machine reaches exactly the same result, so the whole match is one array of
+integers, Godot's own physics is left out of the fight, and a test fails if a floating-point number
+turns up in that folder. What it buys is a thin connection: mostly the buttons pressed, plus a full
+copy of the match ten times a second to catch any drift.
+
+<sub>Tournaments from 4 to 16 players, where each online duel is refereed by one of its two players rather than by the host · ten seconds to come back after a dropped connection · eight-lesson tutorial and a training mode that shows what each hit reaches · 60 fps on a laptop without a dedicated graphics card · French and English, remappable keys, large text, colour-blind colours · if the host leaves, the match ends · pictures, voices and music are AI-generated</sub>
+
+![files](https://img.shields.io/badge/GDScript_files-63-7C3AED?style=flat-square&labelColor=0B0E14)
+![loc](https://img.shields.io/badge/LOC-~18k-22D3EE?style=flat-square&labelColor=0B0E14)
+![fighters](https://img.shields.io/badge/Fighters-12-7C3AED?style=flat-square&labelColor=0B0E14)
+![arenas](https://img.shields.io/badge/Arenas-5-22D3EE?style=flat-square&labelColor=0B0E14)
+![checks](https://img.shields.io/badge/Simulation_checks-235-7C3AED?style=flat-square&labelColor=0B0E14)
+![version](https://img.shields.io/badge/Version-0.9.1-22D3EE?style=flat-square&labelColor=0B0E14)
+
+<br/>
+
+![cost](https://img.shields.io/badge/Est._rebuild_cost-~121k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![effort](https://img.shields.io/badge/Est._effort-~9_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
+
+<sub><i>First playable on 22 December 2026, version 0.9.1 four days later. The count leaves out the networking add-ons, which I didn't write.</i></sub>
+
+[![Play](https://img.shields.io/badge/▶_knockisle.forgenet.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://knockisle.forgenet.fr)
+[![Download](https://img.shields.io/badge/Download_%C2%B7_Windows-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr/telechargements/knockisle)
+
+</td></tr>
+</table>
+
 <!-- ============== GUILDY ============== -->
 <table>
 <tr><td width="850" align="center">
@@ -373,19 +421,19 @@ textures through an optional resource pack, and they play the same without it.
 
 <sub>Guild levels up to 100 · 8 ruins in the Overworld and the Nether, each with a boss that comes back harder · unique weapons with serial numbers, never dealt twice to the same guild · 19 single-use spell scrolls · every setting in commented JSON5, reloaded without a restart · LuckPerms permissions</sub>
 
-![files](https://img.shields.io/badge/Java_files-833-7C3AED?style=flat-square&labelColor=0B0E14)
-![loc](https://img.shields.io/badge/LOC-~181k-22D3EE?style=flat-square&labelColor=0B0E14)
-![tests](https://img.shields.io/badge/Tests-1%2C190-7C3AED?style=flat-square&labelColor=0B0E14)
+![files](https://img.shields.io/badge/Java_files-852-7C3AED?style=flat-square&labelColor=0B0E14)
+![loc](https://img.shields.io/badge/LOC-~183k-22D3EE?style=flat-square&labelColor=0B0E14)
+![tests](https://img.shields.io/badge/Tests-1%2C197-7C3AED?style=flat-square&labelColor=0B0E14)
 ![quests](https://img.shields.io/badge/Quest_types-17-22D3EE?style=flat-square&labelColor=0B0E14)
 ![unique](https://img.shields.io/badge/Unique_items-33-7C3AED?style=flat-square&labelColor=0B0E14)
-![version](https://img.shields.io/badge/Version-1.16.1-22D3EE?style=flat-square&labelColor=0B0E14)
+![version](https://img.shields.io/badge/Version-1.17.0-22D3EE?style=flat-square&labelColor=0B0E14)
 
 <br/>
 
-![cost](https://img.shields.io/badge/Est._rebuild_cost-~917k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
+![cost](https://img.shields.io/badge/Est._rebuild_cost-~927k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
 ![effort](https://img.shields.io/badge/Est._effort-~71_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
-<sub><i>257 of the 1,190 tests are GameTests: they boot a real Minecraft server and check the mod inside a test world.</i></sub>
+<sub><i>259 of the 1,197 tests are GameTests: they boot a real Minecraft server and check the mod inside a test world.</i></sub>
 
 [![Code](https://img.shields.io/badge/▶_Source_code-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://github.com/softpython2884/Guildy)
 [![Download](https://img.shields.io/badge/Download_%C2%B7_latest_release-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://github.com/softpython2884/Guildy/releases/latest)
@@ -399,21 +447,22 @@ textures through an optional resource pack, and they play the same without it.
 
 | Project | Lines counted | Effort | Rebuild cost | Written / kept |
 |:---|---:|---:|---:|---:|
-| **Capibara** | 1 012 733 | 344 person-months | ~4.47 M€ | 1.18× |
+| **Capibara** | 1 552 946 | 541 person-months | ~7.03 M€ | 1.17× |
 | **Fallended** | 357 433 | 76 person-months | ~982 k€ | n/a |
-| **Guildy** | 211 756 | 71 person-months | ~917 k€ | 1.11× |
-| **Marcus** | 124 945 | 60 person-months | ~783 k€ | 2.02× |
-| **Forge Network** | 69 841 | 46 person-months | ~595 k€ | 2.59× |
-| **Elipse RSAI** | 110 802 | 34 person-months | ~441 k€ | 1.09× |
-| **OpenCoperLock** | 28 147 | 10 person-months | ~130 k€ | 1.12× |
+| **Guildy** | 214 208 | 71 person-months | ~927 k€ | 1.10× |
+| **Marcus** | 125 788 | 61 person-months | ~787 k€ | 2.02× |
+| **Forge Network** | 70 128 | 46 person-months | ~597 k€ | 2.59× |
+| **Elipse RSAI** | 118 299 | 36 person-months | ~469 k€ | 1.09× |
+| **OpenCoperLock** | 29 105 | 10 person-months | ~134 k€ | 1.12× |
+| **Knockisle** | 29 508 | 9 person-months | ~121 k€ | 1.10× |
 
 <sub><b>Not money anyone spent.</b> <i>These estimate what it would cost to <b>rebuild</b> each project from scratch with a senior team at the 2026 French senior rate (~650 €/day) — and they are computed rather than guessed. The script is <a href="tools/estimate.py"><code>tools/estimate.py</code></a> and it runs on any of these repositories.</i></sub>
 
 <sub><b>How.</b> <i>Every file is sorted into a zone — payment, security, compliance, integrations, business logic, interface, data model, infrastructure, tests, docs — and each zone carries its own lines-per-hour rate, because billing code with idempotency, webhooks and reconciliation does not cost what CRUD costs. Blank lines cost nothing, and a comment is billed at the documentation rate rather than at the rate of the code it explains. A game is sorted with its own table, one for Godot and one for Minecraft mods: it has no billing or compliance code, and those keywords would only misfile it — "verify" would put 77 test gates under security, and "merchant" a travelling trader under billing. Git history then adds what was written and later rewritten or thrown away, since abandoned work took the same time, and an overhead factor covers what leaves no file behind: architecture, deployment, operations.</i></sub>
 
-<sub><b>A person-month</b> <i>is one person working full time for one month. It is a unit of effort, not a headcount — 344 person-months is roughly what a team of ~86 delivers in four months.</i></sub>
+<sub><b>A person-month</b> <i>is one person working full time for one month. It is a unit of effort, not a headcount — 541 person-months is roughly what a team of ~135 delivers in four months.</i></sub>
 
-<sub><b>Three caveats.</b> <i>The productivity assumption sits at the optimistic end of the published 10–20 lines/hour range, so if these figures are wrong they are low rather than high. On Capibara, payment, security and compliance code is 12 % of the lines but 28 % of the estimate — which is exactly why a flat average would have been worthless here. And Fallended's git history starts with a backup of the whole project on 17 September 2026, so its written/kept ratio can't be measured and its estimate carries almost no rework — one more reason it errs low.</i></sub>
+<sub><b>Three caveats.</b> <i>The productivity assumption sits at the optimistic end of the published 10–20 lines/hour range, so if these figures are wrong they are low rather than high. On Capibara, payment, security and compliance code is 14 % of the lines but 32 % of the estimate — which is exactly why a flat average would have been worthless here. And Fallended's git history starts with a backup of the whole project on 17 September 2026, so its written/kept ratio can't be measured and its estimate carries almost no rework — one more reason it errs low.</i></sub>
 
 </div>
 
@@ -550,17 +599,17 @@ key: **MouseMode** swaps the Windows pointer profile, **AudioSwitcher** changes 
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-61.4_%25-3178C6?style=flat-square&labelColor=0B0E14)
-![GDScript](https://img.shields.io/badge/GDScript-17.2_%25-478CBF?style=flat-square&labelColor=0B0E14)
-![Java](https://img.shields.io/badge/Java-10.6_%25-EA2D2E?style=flat-square&labelColor=0B0E14)
-![Dart](https://img.shields.io/badge/Dart-5.6_%25-0175C2?style=flat-square&labelColor=0B0E14)
-![HTML / CSS](https://img.shields.io/badge/HTML_%2F_CSS-1.5_%25-E34F26?style=flat-square&labelColor=0B0E14)
-![Python](https://img.shields.io/badge/Python-1.1_%25-3776AB?style=flat-square&labelColor=0B0E14)
-![SQL](https://img.shields.io/badge/SQL-0.7_%25-4169E1?style=flat-square&labelColor=0B0E14)
-![Shell](https://img.shields.io/badge/Shell-0.7_%25-4EAA25?style=flat-square&labelColor=0B0E14)
-![Prisma](https://img.shields.io/badge/Prisma-0.7_%25-2D3748?style=flat-square&labelColor=0B0E14)
+![TypeScript](https://img.shields.io/badge/TypeScript-68.6_%25-3178C6?style=flat-square&labelColor=0B0E14)
+![GDScript](https://img.shields.io/badge/GDScript-13.8_%25-478CBF?style=flat-square&labelColor=0B0E14)
+![Java](https://img.shields.io/badge/Java-8.2_%25-EA2D2E?style=flat-square&labelColor=0B0E14)
+![Dart](https://img.shields.io/badge/Dart-4.6_%25-0175C2?style=flat-square&labelColor=0B0E14)
+![HTML / CSS](https://img.shields.io/badge/HTML_%2F_CSS-1.2_%25-E34F26?style=flat-square&labelColor=0B0E14)
+![Python](https://img.shields.io/badge/Python-1.0_%25-3776AB?style=flat-square&labelColor=0B0E14)
+![SQL](https://img.shields.io/badge/SQL-0.9_%25-4169E1?style=flat-square&labelColor=0B0E14)
+![Prisma](https://img.shields.io/badge/Prisma-0.6_%25-2D3748?style=flat-square&labelColor=0B0E14)
+![Shell](https://img.shields.io/badge/Shell-0.6_%25-4EAA25?style=flat-square&labelColor=0B0E14)
 
-<sub><i>Counted across the ten repositories behind this page — <b>1 791 906 lines</b>, private ones included. Re-derive it with <a href="tools/languages.py"><code>tools/languages.py</code></a>. A GitHub language graph would only see the public repos, which is the smaller half.</i></sub>
+<sub><i>Counted across the eleven repositories behind this page — <b>2 352 221 lines</b>, private ones included. Re-derive it with <a href="tools/languages.py"><code>tools/languages.py</code></a>. A GitHub language graph would only see the public repos, which is the smaller half.</i></sub>
 
 </div>
 
