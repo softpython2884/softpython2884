@@ -78,11 +78,6 @@ than one server, the docs explain how to add Redis and BullMQ.
 ![hash](https://img.shields.io/badge/Passwords-Argon2id-22D3EE?style=flat-square&labelColor=0B0E14)
 ![license](https://img.shields.io/badge/License-AGPL_v3-7C3AED?style=flat-square&labelColor=0B0E14)
 
-<br/>
-
-![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_110k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Effort-from_11_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
-
 [![Repo](https://img.shields.io/badge/▶_Read_the_source-181717?style=for-the-badge&labelColor=0B0E14&logo=github)](https://github.com/softpython2884/OpenCoperLock)
 [![Live](https://img.shields.io/badge/copper.forgenet.fr-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://copper.forgenet.fr)
 
@@ -93,7 +88,7 @@ than one server, the docs explain how to add Redis and BullMQ.
 
 ---
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; Main projects
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; Flagship Work
 
 > Four systems in production, two games and a Minecraft mod. The mod's code is public. The rest is
 > private (client work, products that are sold, games whose code isn't ready to be published), so the
@@ -138,11 +133,6 @@ CRM · French invoicing (Factur-X) · Accounting with FEC export · Shop · Inve
 ![langs](https://img.shields.io/badge/Locales-fr_en_es_de-22D3EE?style=flat-square&labelColor=0B0E14)
 ![svc](https://img.shields.io/badge/Docker_services-23-7C3AED?style=flat-square&labelColor=0B0E14)
 
-<br/>
-
-![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_4.0M%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Effort-from_400_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
-
 [![Visit Capibara](https://img.shields.io/badge/▶_capibara.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://capibara.fr)
 [![Forge Network](https://img.shields.io/badge/forgenet.fr-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr)
 
@@ -181,11 +171,6 @@ signed, so an app can check its licence offline.
 ![cert](https://img.shields.io/badge/Assessments-540-22D3EE?style=flat-square&labelColor=0B0E14)
 ![sig](https://img.shields.io/badge/Licences-signed_%C2%B7_offline--verifiable-7C3AED?style=flat-square&labelColor=0B0E14)
 
-<br/>
-
-![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_240k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Effort-from_24_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
-
 [![Live](https://img.shields.io/badge/▶_forgenet.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr)
 [![Console](https://img.shields.io/badge/console.forgenet.fr-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://console.forgenet.fr)
 
@@ -222,11 +207,6 @@ checks Discord's limits (five buttons per row, five rows per message) before you
 ![cmd](https://img.shields.io/badge/Commands-97-7C3AED?style=flat-square&labelColor=0B0E14)
 ![events](https://img.shields.io/badge/Event_handlers-117-22D3EE?style=flat-square&labelColor=0B0E14)
 ![flows](https://img.shields.io/badge/AI_flows-31-7C3AED?style=flat-square&labelColor=0B0E14)
-
-<br/>
-
-![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_540k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Effort-from_54_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 [![Live](https://img.shields.io/badge/▶_marcusbot.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://marcusbot.fr)
 
@@ -267,11 +247,6 @@ network blocks it.
 ![targets](https://img.shields.io/badge/Targets-Android_%26_Windows-7C3AED?style=flat-square&labelColor=0B0E14)
 ![version](https://img.shields.io/badge/Version-1.10.0-22D3EE?style=flat-square&labelColor=0B0E14)
 
-<br/>
-
-![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_310k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Effort-from_31_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
-
 [![Download](https://img.shields.io/badge/▶_Download-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://forgenet.fr/telechargements/elipse)
 
 </td></tr>
@@ -309,11 +284,6 @@ them starts a second copy and connects the two.
 ![gates](https://img.shields.io/badge/Test_gates-77-7C3AED?style=flat-square&labelColor=0B0E14)
 ![blocks](https://img.shields.io/badge/Block_types-102-22D3EE?style=flat-square&labelColor=0B0E14)
 ![species](https://img.shields.io/badge/Creature_species-11-7C3AED?style=flat-square&labelColor=0B0E14)
-
-<br/>
-
-![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_570k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Effort-from_57_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 [![Play](https://img.shields.io/badge/▶_fallended.forgenet.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://fallended.forgenet.fr)
 [![Download](https://img.shields.io/badge/Download_%C2%B7_Windows-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://fallended.forgenet.fr/#dl)
@@ -354,11 +324,6 @@ and a test fails if a decimal ends up in that code.
 ![checks](https://img.shields.io/badge/Simulation_checks-235-7C3AED?style=flat-square&labelColor=0B0E14)
 ![version](https://img.shields.io/badge/Version-0.9.1-22D3EE?style=flat-square&labelColor=0B0E14)
 
-<br/>
-
-![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_110k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Effort-from_11_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
-
 <sub><i>The networking add-ons (netfox and noray) aren't mine and aren't counted.</i></sub>
 
 [![Play](https://img.shields.io/badge/▶_knockisle.forgenet.fr-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://knockisle.forgenet.fr)
@@ -397,11 +362,6 @@ resource pack for the textures of the unique weapons.
 ![quests](https://img.shields.io/badge/Quest_types-17-22D3EE?style=flat-square&labelColor=0B0E14)
 ![unique](https://img.shields.io/badge/Unique_items-33-7C3AED?style=flat-square&labelColor=0B0E14)
 ![version](https://img.shields.io/badge/Version-1.17.0-22D3EE?style=flat-square&labelColor=0B0E14)
-
-<br/>
-
-![cost](https://img.shields.io/badge/Rebuild_by_a_team-from_770k%E2%82%AC-F59E0B?style=flat-square&labelColor=0B0E14)
-![effort](https://img.shields.io/badge/Effort-from_77_person--months-F59E0B?style=flat-square&labelColor=0B0E14)
 
 [![Code](https://img.shields.io/badge/▶_Source_code-7C3AED?style=for-the-badge&labelColor=0B0E14)](https://github.com/softpython2884/Guildy)
 [![Download](https://img.shields.io/badge/Download_%C2%B7_latest_release-22D3EE?style=for-the-badge&labelColor=0B0E14)](https://github.com/softpython2884/Guildy/releases/latest)
