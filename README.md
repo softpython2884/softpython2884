@@ -474,6 +474,19 @@ that are already running.
 
 ---
 
+## <img src="assets/icons/sprout.svg" height="26" alt="" />&nbsp; My first projects
+
+> This is where I started. None of them are available anymore.
+
+- **2018: Choupou.** My very first project, a simple search engine. It had a home page, a search
+  algorithm and a results page inspired by Google's, but much simpler. I added the websites by hand.
+- **2019: Choupou 2.0.** The next version. I still added the websites by hand, but it had accounts, a
+  members' area, animal backgrounds that changed, and a few other silly features.
+- **Later: Blaze.** A web browser I tried to make in Python. I dropped it quickly because I wasn't
+  happy with it.
+
+---
+
 ## <img src="https://api.iconify.design/lucide/wrench.svg?color=%237C3AED&height=26" height="26" alt="" />&nbsp; Tech Stack
 
 <div align="center">
