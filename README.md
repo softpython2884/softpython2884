@@ -33,7 +33,7 @@ const nightFury = {
   founder: "Forge Network · forgenet.fr",
   stack:   ["TypeScript", "Next.js", "React", "Node", "Dart", "Godot", "PostgreSQL", "Docker", "Linux"],
   now:     ["Capibara (SaaS suite)", "Knockisle (platform fighter)"],
-  learning:"Scala",
+  learning:["C++", "Scala"],
 };
 ```
 
