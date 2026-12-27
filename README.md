@@ -478,12 +478,16 @@ that are already running.
 
 > This is where I started. None of them are available anymore.
 
-- **2018: Choupou.** My very first project, a simple search engine. It had a home page, a search
-  algorithm and a results page inspired by Google's, but much simpler. I added the websites by hand.
+- **2018: Choupou.** My very first project, a simple search engine in plain HTML, CSS and JavaScript.
+  It had a home page, a search algorithm and a results page inspired by Google's, but much simpler. I
+  added the websites by hand.
 - **2019: Choupou 2.0.** The next version. I still added the websites by hand, but it had accounts, a
   members' area, animal backgrounds that changed, and a few other silly features.
 - **Later: Blaze.** A web browser I tried to make in Python. I dropped it quickly because I wasn't
   happy with it.
+
+Around 2020 I also tried PHP for a while, but I ended up sticking with JavaScript, and moved to
+TypeScript much later.
 
 ---
 
